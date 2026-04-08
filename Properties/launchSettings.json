@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "$(MSBuildProjectName)": {
+      "commandName": "Executable",
+      "executablePath": ".\\CI.OnLine.exe",
+      "workingDirectory": "..\\bin\\Release"
+    }
+  }
+}
